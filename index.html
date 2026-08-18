@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Low Season</title>
+<style>
+:root {
+  --ground: #2c2f2c; --ground-deep: #272a27; --ink: #b9c6bb; --ink-bright: #dde6de;
+  --ink-dim: #7d887e; --ink-faint: #5a635b; --rule: #3d423d; --accent: #8e9a90;
+  --serif: 'Iowan Old Style', 'Palatino Nova', Palatino, Georgia, serif;
+  --mono: ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html { background: var(--ground); }
+body {
+  background: var(--ground); color: var(--ink);
+  font-family: var(--serif); line-height: 1.55; margin: 0; padding: 0 24px;
+}
+.sheet { max-width: 640px; margin: 0 auto; padding: 96px 0 120px; }
+h1 { font-size: 2rem; font-weight: 400; color: var(--ink-bright); margin: 0 0 12px; letter-spacing: 0.01em; }
+.lede { max-width: 54ch; color: var(--ink); margin: 0 0 56px; }
+.label {
+  font-family: var(--mono); font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--ink-faint); margin: 0 0 14px; padding-bottom: 10px; border-bottom: 1px solid var(--rule);
+}
+.app { display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
+  padding: 18px 0; border-bottom: 1px solid var(--rule); }
+.app .name { font-size: 1.15rem; color: var(--ink-bright); }
+.app .what { color: var(--ink-dim); font-size: 0.95rem; max-width: 40ch; margin-top: 2px; }
+.app .links { font-family: var(--mono); font-size: 11px; white-space: nowrap; }
+.app .links a { color: var(--ink-dim); text-decoration: underline; text-underline-offset: 3px; text-decoration-style: dotted; }
+.app .links a:hover { color: var(--ink-bright); }
+footer { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--rule);
+  color: var(--ink-faint); font-size: 0.9rem; max-width: 54ch; }
+footer a { color: var(--ink-dim); }
+</style>
+</head>
+<body>
+<main class="sheet">
+  <header>
+    <h1>Low Season</h1>
+    <p class="lede">Small, quiet apps. Each one does a single thing carefully, keeps
+    your data on your phone, and asks for nothing it does not need.</p>
+  </header>
+
+  <p class="label">Apps</p>
+
+  <div class="app">
+    <div>
+      <div class="name">Dryspell</div>
+      <div class="what">Stop watering on a schedule. Check the soil; Dryspell learns
+      when each plant actually dries.</div>
+    </div>
+    <div class="links"><a href="dryspell/privacy.html">privacy</a></div>
+  </div>
+
+  <footer>
+    <p>Support and anything else: <a href="mailto:samevans7260@gmail.com">samevans7260@gmail.com</a>.
+    Replies come from a person.</p>
+  </footer>
+</main>
+</body>
+</html>
